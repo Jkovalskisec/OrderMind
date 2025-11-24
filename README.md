@@ -59,7 +59,7 @@ venv\Scripts\activate  # Windows
 Instale dependências: pip install -r requirements.txt
 
 
-Gere o DB: python ordermind.py
+Gere o DB: python ordermind.db.py
 
 
 Rode o app: streamlit run app.py
